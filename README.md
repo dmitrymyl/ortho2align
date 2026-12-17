@@ -1,8 +1,10 @@
 # ortho2align
-```ortho2align``` is a lncRNA ortholog discovery CLI tool based on syntenic regions and statistical assessment of alignment nonrandomness.
+`ortho2align` is a command-line tool that finds orthologs of novel lncRNAs in another species. It aligns each lncRNA to its syntenic region and keeps only alignments that are statistically better than random, controlling the false discovery rate.
+
+Published in [BMC Bioinformatics (2022)](https://doi.org/10.1186/s12859-022-04929-y).
 
 ## What can it be used for?
-```ortho2align``` can be used to find orthologs of de novo discovered lncRNAs of one species in another species and additionally anotate found orthologs with given genes of the other species. ```ortho2align``` allows one to control sensitivity and specificity of the procedure.
+```ortho2align``` can be used to find orthologs of de novo discovered lncRNAs of one species in another species and additionally annotate found orthologs with given genes of the other species. ```ortho2align``` allows one to control sensitivity and specificity of the procedure.
 
 ## How does it work?
 The ortho2align pipeline consists of several steps. A graphical description of the algorithm for a single lncRNA is shown below.
