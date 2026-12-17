@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use ortho2align, please cite the article below."
+title: "ortho2align"
+type: software
+authors:
+  - family-names: Mylarshchikov
+    given-names: Dmitry E.
+    orcid: "https://orcid.org/0000-0002-3683-1725"
+version: 1.0.5
+license: GPL-3.0
+repository-code: "https://github.com/dmitrymyl/ortho2align"
+keywords:
+  - lncRNA
+  - orthologs
+  - synteny
+  - comparative genomics
+preferred-citation:
+  type: article
+  title: "ortho2align: a sensitive approach for searching for orthologues of novel lncRNAs"
+  authors:
+    - family-names: Mylarshchikov
+      given-names: Dmitry E.
+      orcid: "https://orcid.org/0000-0002-3683-1725"
+    - family-names: Mironov
+      given-names: Andrey A.
+  journal: "BMC Bioinformatics"
+  volume: 23
+  start: 384
+  year: 2022
+  doi: 10.1186/s12859-022-04929-y
